@@ -1,123 +1,381 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0812">
-<title>PIANO STORE | فروشگاه خدمات دیجیتال</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIANO STORE | فروشگاه دیجیتال</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
-:root{--bg:#0b0812;--panel:#171222;--panel2:#20182e;--purple:#b98af5;--purple2:#8754d5;--text:#f8f5fc;--muted:#aaa0b7;--line:#ffffff16;--green:#80ddb2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -18%,#7545a944,transparent 48%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative}
-.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:900}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#e1c8ff,#9561dc);color:#1a1025;display:grid;place-items:center;font-size:24px;box-shadow:0 0 25px #a65cff44}.brand small{display:block;font-size:9px;letter-spacing:2px;color:var(--muted);direction:ltr;text-align:right}
-nav{display:flex;gap:20px;color:#c7bdd2;font-size:12px}nav a:hover{color:var(--purple)}
-.header-actions{display:flex;gap:9px;align-items:center}.pill,.cart-button{border:1px solid #b98af544;background:#b98af510;color:#eadcff;padding:9px 13px;border-radius:30px;font:inherit;font-size:11px;cursor:pointer}.cart-button b{background:var(--purple);color:#180e24;border-radius:20px;padding:1px 7px;margin-right:5px}
-.hero{padding:76px 0 54px;text-align:center}.eyebrow{display:inline-block;border:1px solid #b98af544;border-radius:30px;padding:7px 15px;color:#dfc8ff;background:#b98af50d;font-size:11px}
-h1{font-size:clamp(34px,7vw,62px);line-height:1.45;margin:18px 0 10px;font-weight:900}h1 span{background:linear-gradient(90deg,#fff,#d9baff,#a36be9);-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{color:var(--muted);font-size:14px;line-height:2;max-width:620px;margin:0 auto 24px}.hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;border:0;border-radius:13px;padding:12px 19px;background:linear-gradient(100deg,#9560dc,#d0a8ff);color:#190f25;font:inherit;font-size:12px;font-weight:900;cursor:pointer}.btn.secondary{background:#ffffff09;color:#eee3fb;border:1px solid var(--line)}
-.section-head{display:flex;align-items:center;gap:12px;margin:30px 0 16px;font-size:19px}.section-head:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#b98af544)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:25px}
-.card{position:relative;overflow:hidden;background:linear-gradient(145deg,#1d1729,#120e1b);border:1px solid #b98af526;border-radius:21px;padding:22px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 15px 40px #0003;transition:.2s}
-.card:hover{transform:translateY(-3px);border-color:#b98af577}.card:before{content:"";position:absolute;width:150px;height:150px;right:-90px;top:-95px;border-radius:50%;background:#a65cff25;filter:blur(22px)}
-.iconbox{width:49px;height:49px;border-radius:15px;background:#b98af518;border:1px solid #b98af52a;display:grid;place-items:center;color:#e0c6ff;font-size:23px;margin-bottom:14px}.tag{font-size:9px;color:#d9bdff;border:1px solid #b98af533;padding:4px 9px;border-radius:20px;margin-bottom:8px}
-h2{font-size:19px;margin:0 0 7px}.desc{font-size:12px;color:var(--muted);line-height:1.9;margin:0 0 15px}.card .btn{width:100%;margin-top:auto}
-.prices{width:100%;border-collapse:collapse;font-size:12px;margin:0 0 15px}.prices td{padding:8px 2px;border-bottom:1px solid #ffffff0e;color:#e9e1f3}.prices td:last-child{text-align:left;color:#d9baff;font-weight:700;white-space:nowrap}
-.price-note{font-size:10px;color:#9e91ae;margin:0 0 12px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 38px}.feature{padding:17px;border:1px solid var(--line);background:#ffffff06;border-radius:16px}.feature strong{display:block;font-size:13px;margin-bottom:5px}.feature span{font-size:11px;color:var(--muted);line-height:1.8}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:linear-gradient(145deg,#1a1425,#110d19);border:1px solid var(--line);border-radius:20px;padding:22px}
-.review-empty{color:var(--muted);font-size:12px;line-height:2}.review-empty strong{color:#e5d4fb}
-.faq details{border-bottom:1px solid var(--line);padding:13px 0}.faq summary{cursor:pointer;font-size:13px;font-weight:700}.faq p{color:var(--muted);font-size:12px;line-height:2;margin:10px 0 2px}
-.cart-list{display:grid;gap:9px;margin:10px 0}.cart-row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#ffffff08;padding:10px 12px;border-radius:12px;font-size:12px}.cart-row button{border:0;background:none;color:#f0a6b5;font:inherit;cursor:pointer}.cart-empty{font-size:12px;color:var(--muted);padding:8px 0}.cart-total{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;font-size:13px}
-.notice{color:#bdb2ca;font-size:11px;line-height:2;margin-top:12px}
-footer{margin-top:42px;text-align:center;border-top:1px solid var(--line);padding:24px;color:#81778d;font-size:11px}footer b{color:#d7baff}
-.floating{position:fixed;left:17px;bottom:17px;z-index:5;box-shadow:0 8px 28px #0008}
-@media(max-width:720px){nav{display:none}.hero{padding:52px 0 36px}.subtitle{font-size:12px}.grid,.two-col{grid-template-columns:1fr}.features{grid-template-columns:1fr}.card{padding:19px}.brand{font-size:16px}.pill{display:none}}
+
+:root{
+ --bg:#080710;
+ --card:#141020;
+ --purple:#a855f7;
+ --light:#d8b4fe;
+ --muted:#a19aad;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:var(--bg);color:#fff;
+ font-family:'Vazirmatn',sans-serif;
+ overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1100px,92%);margin:auto}
+header{
+ position:sticky;top:0;z-index:10;
+ background:#0b0913eF;
+ border-bottom:1px solid #ffffff12;
+ backdrop-filter:blur(15px);
+}
+.nav{
+ min-height:72px;display:flex;
+ align-items:center;justify-content:space-between;
+ gap:12px;
+}
+.logo{font-size:21px;font-weight:900;color:var(--light)}
+.logo span{color:white}
+.navlinks{display:flex;gap:22px;color:#c5bdce;font-size:13px}
+.cartbtn,.primary{
+ border:0;border-radius:12px;
+ background:linear-gradient(135deg,#9333ea,#6d28d9);
+ color:white;padding:11px 17px;font-weight:800;
+ box-shadow:0 5px 25px #9333ea35;
+}
+.hero{
+ text-align:center;padding:90px 15px 65px;
+ background:radial-gradient(ellipse at 50% 0%,#7925ba38,transparent 65%);
+}
+.tag{
+ display:inline-block;border:1px solid #a855f755;
+ background:#a855f713;color:#d8b4fe;
+ padding:7px 15px;border-radius:30px;font-size:12px;
+}
+.hero h1{font-size:clamp(35px,7vw,65px);font-weight:900;line-height:1.5;margin:18px 0}
+.hero h1 span{color:#c084fc}
+.hero p{color:var(--muted);max-width:570px;margin:0 auto 25px;line-height:2}
+.section{padding:48px 0}
+.section-title{margin-bottom:25px}
+.section-title h2{font-size:25px}
+.section-title p{color:var(--muted);font-size:13px;margin-top:7px}
+.grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+}
+.card{
+ background:linear-gradient(145deg,#191329,#100d19);
+ border:1px solid #ffffff12;border-radius:20px;
+ padding:22px;position:relative;overflow:hidden;
+ transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:#a855f777}
+.card:before{
+ content:"";position:absolute;width:130px;height:130px;
+ background:#9333ea18;filter:blur(45px);top:-55px;left:-30px;
+}
+.card-icon{
+ width:49px;height:49px;display:grid;place-items:center;
+ border-radius:15px;background:#a855f71d;
+ color:#d8b4fe;font-size:23px;margin-bottom:15px;
+}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-size:12px;color:var(--muted);line-height:1.9;min-height:44px}
+.price{font-size:19px;font-weight:900;color:#d8b4fe;margin:17px 0}
+.card button{width:100%;padding:11px;border-radius:11px;
+ border:1px solid #a855f755;background:#a855f719;color:#e9d5ff;
+ font-weight:700}
+.card button:hover{background:#9333ea;color:white}
+.plan-list{display:grid;gap:10px}
+.plan{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:10px;background:#ffffff06;border:1px solid #ffffff12;
+ padding:13px;border-radius:12px;font-size:13px;
+}
+.plan b{color:#d8b4fe}
+.plan button{
+ background:#9333ea;border:0;color:white;border-radius:8px;
+ padding:8px 12px;font-size:12px
+}
+.note{font-size:11px;color:var(--muted);margin-top:12px}
+.faq-item{
+ border:1px solid #ffffff14;background:#141020;
+ padding:17px;border-radius:13px;margin-bottom:10px;
+}
+.faq-item summary{cursor:pointer;font-weight:700;font-size:14px}
+.faq-item p{color:var(--muted);font-size:13px;line-height:2;margin-top:12px}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.review{background:#141020;padding:20px;border:1px solid #ffffff12;border-radius:16px}
+.review p{color:#bcb4c9;font-size:13px;line-height:2}
+.stars{color:#fbbf24;margin-bottom:10px}
+footer{
+ border-top:1px solid #ffffff12;padding:30px 0;
+ text-align:center;color:var(--muted);font-size:12px;line-height:2.2;
+}
+.overlay{
+ position:fixed;inset:0;background:#000b;z-index:30;
+ display:none;justify-content:flex-end;
+}
+.overlay.show{display:flex}
+.drawer{
+ width:min(420px,100%);height:100%;overflow:auto;
+ background:#100d19;padding:22px;
+ border-left:1px solid #ffffff15;
+}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.close{background:#ffffff12;border:0;color:white;padding:8px 12px;border-radius:9px}
+.cart-row{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:10px;padding:13px 0;border-bottom:1px solid #ffffff12;font-size:13px;
+}
+.remove{color:#f87171;border:0;background:none}
+.total{display:flex;justify-content:space-between;margin:22px 0;font-weight:900}
+.empty{text-align:center;color:var(--muted);padding:45px 0}
+.checkout{width:100%;padding:14px}
+.toast{
+ position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
+ background:#282038;color:white;padding:12px 20px;
+ border-radius:12px;display:none;z-index:50;font-size:13px;
+}
+@media(max-width:750px){
+ .navlinks{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .card{padding:15px}
+ .card h3{font-size:15px}
+ .card p{font-size:11px}
+ .price{font-size:15px}
+ .hero{padding-top:65px}
+ .reviews{grid-template-columns:1fr}
+}
+@media(max-width:390px){
+ .grid{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
+
 <header>
-<a class="brand" href="#"><span class="logo">♫</span><span>PIANO STORE<small>DIGITAL SERVICES</small></span></a>
-<nav><a href="#services">محصولات</a><a href="#reviews">نظرات</a><a href="#faq">سوالات متداول</a><a href="#support">پشتیبانی</a></nav>
-<div class="header-actions"><a class="pill" href="https://t.me/piano_vpn?direct" target="_blank" rel="noopener">ارتباط با ما ↗</a><button class="cart-button" onclick="document.getElementById('cart').scrollIntoView({behavior:'smooth'})">سبد سفارش <b id="cartCount">۰</b></button></div>
+ <div class="container nav">
+  <a class="logo" href="#">♛ PIANO <span>STORE</span></a>
+  <nav class="navlinks">
+   <a href="#services">سرویس‌ها</a>
+   <a href="#plans">تعرفه‌ها</a>
+   <a href="#faq">سوالات متداول</a>
+   <a href="#support">پشتیبانی</a>
+  </nav>
+  <button class="cartbtn" onclick="openCart()">سبد خرید <span id="count">۰</span></button>
+ </div>
 </header>
-<main>
+
 <section class="hero">
-<div class="eyebrow">✦ تجربه‌ای ساده برای خدمات دیجیتال</div>
-<h1>دنیای دیجیتال،<br><span>یک انتخاب هوشمندانه</span></h1>
-<p class="subtitle">از ابزارهای هوش مصنوعی تا سرویس‌های اتصال؛ محصول موردنظرت رو انتخاب کن و سفارش رو به‌سادگی ثبت کن.</p>
-<div class="hero-actions"><a class="btn" href="#services">مشاهده سرویس‌ها</a><a class="btn secondary" href="https://t.me/piano_vpn?direct" target="_blank" rel="noopener">سفارش مستقیم در تلگرام ↗</a></div>
+ <span class="tag">✦ فروشگاه خدمات دیجیتال</span>
+ <h1>دنیای دیجیتال<br><span>با پیانو استور</span></h1>
+ <p>خدمات دیجیتال، سرویس‌های هوشمند و اشتراک‌های کاربردی؛ ساده، سریع و مطمئن.</p>
+ <a href="#services" class="primary">مشاهده سرویس‌ها ↓</a>
 </section>
-<div class="features">
-<div class="feature"><strong>✦ انتخاب آسان</strong><span>سرویس‌ها و تعرفه‌ها رو یک‌جا ببین.</span></div>
-<div class="feature"><strong>⌁ ثبت سفارش سریع</strong><span>سفارش رو از طریق تلگرام ارسال کن.</span></div>
-<div class="feature"><strong>◈ پشتیبانی</strong><span>برای راهنمایی و استعلام با ما در ارتباط باش.</span></div>
-</div>
-<div class="section-head" id="services">محصولات و سرویس‌ها</div>
-<div class="section-head">هوش مصنوعی</div>
-<section class="grid">
-<article class="card"><div class="iconbox">✳</div><span class="tag">AI ASSISTANT</span><h2>ChatGPT Premium</h2><p class="desc">دسترسی به قابلیت‌های پیشرفته هوش مصنوعی برای گفتگو، یادگیری، تولید محتوا و کارهای روزمره.</p><button class="btn" onclick="addToCart('ChatGPT Premium','استعلام قیمت')">افزودن به سبد سفارش</button></article>
-<article class="card"><div class="iconbox">✦</div><span class="tag">GOOGLE AI</span><h2>Google Gemini</h2><p class="desc">دستیار هوشمند گوگل برای ایده‌پردازی، تحلیل، پاسخ‌گویی و کارهای خلاقانه.</p><button class="btn" onclick="addToCart('Google Gemini','استعلام قیمت')">افزودن به سبد سفارش</button></article>
+
+<main class="container">
+
+<section class="section" id="services">
+ <div class="section-title">
+  <h2>سرویس‌های ویژه</h2>
+  <p>سرویس مورد نظرت رو انتخاب کن و به سبد خرید اضافه کن.</p>
+ </div>
+ <div class="grid">
+  <article class="card">
+   <div class="card-icon">✦</div>
+   <h3>ChatGPT Premium</h3>
+   <p>دسترسی به امکانات هوش مصنوعی ChatGPT.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('ChatGPT Premium',0)">انتخاب سرویس</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">✧</div>
+   <h3>Google Gemini</h3>
+   <p>سرویس هوشمند گوگل و امکانات پیشرفته آن.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('Google Gemini',0)">انتخاب سرویس</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">◈</div>
+   <h3>IR SPEEDY</h3>
+   <p>برای دریافت تعرفه و اطلاعات بیشتر پیام بده.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('IR SPEEDY',0)">درخواست قیمت</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">⌁</div>
+   <h3>Telegram Premium</h3>
+   <p>اشتراک تلگرام پریمیوم.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('Telegram Premium',0)">انتخاب سرویس</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">★</div>
+   <h3>Telegram Stars</h3>
+   <p>خرید استارز تلگرام.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('Telegram Stars',0)">انتخاب سرویس</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">▣</div>
+   <h3>Visa Gift Card</h3>
+   <p>کارت هدیه و خدمات پرداخت بین‌المللی.</p>
+   <div class="price">استعلام قیمت</div>
+   <button onclick="add('Visa Gift Card',0)">انتخاب سرویس</button>
+  </article>
+ </div>
 </section>
-<div class="section-head">سرویس‌های VPN</div>
-<section class="grid">
-<article class="card"><div class="iconbox">⌁</div><span class="tag">V2RAY</span><h2>کانفیگ V2Ray</h2><p class="desc">پلن‌های حجمی متنوع؛ پلن موردنظرت رو انتخاب کن.</p>
-<table class="prices">
-<tr><td>۱۰ گیگ · یک ماهه</td><td>۱۵۰ هزار تومان</td><td><button class="pill" onclick="addToCart('V2Ray · ۱۰ گیگ · یک ماهه','۱۵۰ هزار تومان')">انتخاب</button></td></tr>
-<tr><td>۲۰ گیگ · یک ماهه</td><td>۲۰۰ هزار تومان</td><td><button class="pill" onclick="addToCart('V2Ray · ۲۰ گیگ · یک ماهه','۲۰۰ هزار تومان')">انتخاب</button></td></tr>
-<tr><td>۳۰ گیگ · یک ماهه</td><td>۲۸۰ هزار تومان</td><td><button class="pill" onclick="addToCart('V2Ray · ۳۰ گیگ · یک ماهه','۲۸۰ هزار تومان')">انتخاب</button></td></tr>
-<tr><td>۵۰ گیگ · ۴۵ روزه</td><td>۳۵۰ هزار تومان</td><td><button class="pill" onclick="addToCart('V2Ray · ۵۰ گیگ · ۴۵ روزه','۳۵۰ هزار تومان')">انتخاب</button></td></tr>
-<tr><td>۱۰۰ گیگ · دو ماهه</td><td>۵۵۰ هزار تومان</td><td><button class="pill" onclick="addToCart('V2Ray · ۱۰۰ گیگ · دو ماهه','۵۵۰ هزار تومان')">انتخاب</button></td></tr>
-</table><p class="price-note">قیمت‌ها بر اساس تعرفه‌های فعلی ثبت‌شده در سایت هستند.</p><button class="btn" onclick="addToCart('V2Ray · انتخاب پلن در گفتگو','استعلام')">سوال درباره پلن‌ها</button></article>
-<article class="card"><div class="iconbox">⚡</div><span class="tag">IR SPEEDY</span><h2>IR Speedy</h2><p class="desc">برای دریافت قیمت به‌روز و شرایط سرویس، درخواستت رو ارسال کن.</p><button class="btn" onclick="addToCart('IR Speedy','استعلام قیمت روز')">افزودن به سبد سفارش</button></article>
+
+<section class="section" id="plans">
+ <div class="section-title">
+  <h2>تعرفه‌های V2Ray</h2>
+  <p>بسته مورد نظرت رو انتخاب کن و به سبد خریدت اضافه کن.</p>
+ </div>
+ <div class="grid">
+  <article class="card">
+   <div class="card-icon">◉</div>
+   <h3>بسته‌های اینترنت</h3>
+   <p>تعرفه‌های موجود</p>
+   <div class="plan-list">
+    <div class="plan"><span>۱۰ گیگ | یک ماهه</span><b>۱۵۰ هزار</b></div>
+    <div class="plan"><span>۲۰ گیگ | یک ماهه</span><b>۲۰۰ هزار</b></div>
+    <div class="plan"><span>۳۰ گیگ | یک ماهه</span><b>۲۸۰ هزار</b></div>
+    <div class="plan"><span>۵۰ گیگ | ۴۵ روزه</span><b>۳۵۰ هزار</b></div>
+    <div class="plan"><span>۱۰۰ گیگ | دو ماهه</span><b>۵۵۰ هزار</b></div>
+   </div>
+   <div class="note">مبالغ به تومان هستند.</div>
+   <button style="margin-top:15px" onclick="add('بسته V2Ray - ۱۰ گیگ یک ماهه',150000)">افزودن بسته ۱۰ گیگ</button>
+   <button style="margin-top:8px" onclick="add('بسته V2Ray - ۲۰ گیگ یک ماهه',200000)">افزودن بسته ۲۰ گیگ</button>
+   <button style="margin-top:8px" onclick="add('بسته V2Ray - ۳۰ گیگ یک ماهه',280000)">افزودن بسته ۳۰ گیگ</button>
+   <button style="margin-top:8px" onclick="add('بسته V2Ray - ۵۰ گیگ ۴۵ روزه',350000)">افزودن بسته ۵۰ گیگ</button>
+   <button style="margin-top:8px" onclick="add('بسته V2Ray - ۱۰۰ گیگ دو ماهه',550000)">افزودن بسته ۱۰۰ گیگ</button>
+  </article>
+  <article class="card">
+   <div class="card-icon">⚡</div>
+   <h3>IR SPEEDY</h3>
+   <p>تعرفه این سرویس متغیر است و برای دریافت قیمت روز با پشتیبانی در ارتباط باش.</p>
+   <div class="price">قیمت روز</div>
+   <button onclick="add('IR SPEEDY - استعلام قیمت',0)">درخواست استعلام</button>
+  </article>
+ </div>
 </section>
-<div class="section-head" id="cart">سبد سفارش</div>
-<section class="panel">
-<p class="desc">محصولاتت رو اینجا بررسی کن. با زدن دکمه ثبت سفارش، متن آماده به تلگرام منتقل می‌شه.</p>
-<div id="cartItems" class="cart-list"><div class="cart-empty">سبد سفارش هنوز خالیه.</div></div>
-<div class="cart-total"><strong>تعداد آیتم‌ها</strong><strong id="cartTotal">۰</strong></div>
-<div class="hero-actions" style="justify-content:flex-start;margin-top:15px"><button class="btn" onclick="sendOrder()">ارسال سفارش به تلگرام ↗</button><button class="btn secondary" onclick="clearCart()">پاک کردن سبد</button></div>
-<p class="notice">ثبت سفارش و هماهنگی نهایی در تلگرام انجام می‌شه. این صفحه در حال حاضر درگاه پرداخت آنلاین یا ثبت سفارش سمت سرور نداره.</p>
+
+<section class="section">
+ <div class="section-title">
+  <h2>چرا پیانو استور؟</h2>
+  <p>تجربه خرید ساده و راحت</p>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="card-icon">⚡</div><h3>ثبت سفارش آسان</h3><p>سفارش خودت رو در چند مرحله ثبت کن.</p></div>
+  <div class="card"><div class="card-icon">◈</div><h3>پشتیبانی</h3><p>برای سوالات و پیگیری سفارش با ما در ارتباط باش.</p></div>
+  <div class="card"><div class="card-icon">♛</div><h3>تجربه متفاوت</h3><p>خدمات دیجیتال در محیطی مدرن و ساده.</p></div>
+ </div>
 </section>
-<div class="section-head" id="reviews">تجربه مشتریان</div>
-<section class="panel"><div class="review-empty"><strong>نظرات مشتریان به‌زودی اینجا قرار می‌گیره.</strong><br>برای حفظ اعتماد، فقط بازخوردهای واقعی و تأییدشده منتشر می‌شن.</div></section>
-<div class="section-head" id="faq">سوالات متداول</div>
-<section class="panel faq">
-<details><summary>چطور سفارش ثبت کنم؟</summary><p>محصول یا پلن موردنظرت رو انتخاب کن، به سبد سفارش اضافه کن و روی «ارسال سفارش به تلگرام» بزن. می‌تونی مستقیم هم از تلگرام پیام بدی.</p></details>
-<details><summary>قیمت ChatGPT و Gemini چقدره؟</summary><p>برای دریافت قیمت و شرایط فعلی، محصول رو به سبد اضافه کن و درخواست استعلام بفرست.</p></details>
-<details><summary>قیمت IR Speedy ثابته؟</summary><p>خیر؛ برای دریافت قیمت به‌روز و شرایط سرویس، از طریق تلگرام استعلام بگیر.</p></details>
-<details><summary>پرداخت آنلاین داخل سایت انجام می‌شه؟</summary><p>در نسخه فعلی پرداخت آنلاین فعال نیست و هماهنگی سفارش در تلگرام انجام می‌شه.</p></details>
+
+<section class="section">
+ <div class="section-title"><h2>نظرات مشتریان</h2><p>تجربه کاربران پیانو استور</p></div>
+ <div class="reviews">
+  <div class="review"><div class="stars">★★★★★</div><p>طراحی سایت و روند ثبت سفارش خیلی ساده و راحت بود.</p><b>مشتری پیانو استور</b></div>
+  <div class="review"><div class="stars">★★★★★</div><p>پشتیبانی پاسخ‌گو و تجربه خرید خوبی داشتم.</p><b>مشتری پیانو استور</b></div>
+ </div>
+ <p class="note">این نظرات نمونه هستند؛ قبل از انتشار، با نظر واقعی مشتریان جایگزین شوند.</p>
 </section>
-<div class="section-head" id="support">پشتیبانی پیانو استور</div>
-<section class="panel"><h2>سوالی داری؟</h2><p class="desc">برای راهنمایی، استعلام قیمت یا پیگیری سفارش، مستقیم پیام بده.</p><a class="btn" href="https://t.me/piano_vpn?direct" target="_blank" rel="noopener">ورود به دایرکت تلگرام ↗</a></section>
+
+<section class="section" id="faq">
+ <div class="section-title"><h2>سوالات متداول</h2><p>پاسخ سوالات پرتکرار</p></div>
+ <details class="faq-item"><summary>چطور سفارش ثبت کنم؟</summary><p>سرویس مورد نظرت رو انتخاب کن، به سبد خرید اضافه کن و از طریق تلگرام سفارش رو ارسال کن.</p></details>
+ <details class="faq-item"><summary>چطور قیمت سرویس‌ها رو بگیرم؟</summary><p>برای سرویس‌هایی که قیمت ثابت ندارند، درخواست استعلام بفرست.</p></details>
+ <details class="faq-item"><summary>چطور سفارش خودم رو پیگیری کنم؟</summary><p>از طریق گفت‌وگوی تلگرام با پشتیبانی در ارتباط باش.</p></details>
+</section>
+
+<section class="section" id="support">
+ <div class="card" style="text-align:center">
+  <div class="card-icon" style="margin:0 auto 15px">✉</div>
+  <h2>نیاز به راهنمایی داری؟</h2>
+  <p style="margin:10px auto 20px">تیم پشتیبانی پیانو استور آماده پاسخ‌گویی به سوالات شماست.</p>
+  <a class="primary" href="https://t.me/piano_vpn?direct" target="_blank">ارتباط با پشتیبانی تلگرام</a>
+ </div>
+</section>
+
 </main>
-<footer>© 2026 <b>PIANO STORE</b> — تمامی حقوق محفوظ است.</footer>
+
+<footer>
+ <div class="container">
+  <div class="logo">♛ PIANO STORE</div>
+  فروشگاه خدمات دیجیتال و اشتراک‌های هوشمند<br>
+  © تمامی حقوق برای پیانو استور محفوظ است.
+ </div>
+</footer>
+
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeCart()">
+ <div class="drawer">
+  <div class="drawer-head">
+   <h2>سبد خرید</h2>
+   <button class="close" onclick="closeCart()">بستن ×</button>
+  </div>
+  <div id="cartItems"><div class="empty">سبد خریدت خالیه.</div></div>
+  <div class="total"><span>جمع کل</span><span id="total">۰ تومان</span></div>
+  <button class="primary checkout" onclick="checkout()">ثبت سفارش در تلگرام</button>
+  <p class="note">ثبت نهایی سفارش و هماهنگی پرداخت از طریق تلگرام انجام می‌شود.</p>
+ </div>
 </div>
-<a class="btn floating" href="https://t.me/piano_vpn?direct" target="_blank" rel="noopener">پشتیبانی تلگرام ↗</a>
+<div class="toast" id="toast"></div>
+
 <script>
-const TELEGRAM_URL='https://t.me/piano_vpn?direct';
+const TELEGRAM = "https://t.me/piano_vpn?direct";
 let cart=[];
-function addToCart(name,price){cart.push({name,price});renderCart();document.getElementById('cart').scrollIntoView({behavior:'smooth',block:'center'});}
-function renderCart(){
+
+function money(n){
+ return n.toLocaleString('fa-IR')+' تومان';
+}
+function notify(msg){
+ const t=document.getElementById('toast');
+ t.textContent=msg;t.style.display='block';
+ setTimeout(()=>t.style.display='none',2200);
+}
+function add(name,price){
+ cart.push({name,price});
+ render();
+ notify('به سبد خرید اضافه شد');
+}
+function removeItem(i){
+ cart.splice(i,1);render();
+}
+function render(){
+ document.getElementById('count').textContent=cart.length.toLocaleString('fa-IR');
  const box=document.getElementById('cartItems');
- document.getElementById('cartCount').textContent=cart.length.toLocaleString('fa-IR');
- document.getElementById('cartTotal').textContent=cart.length.toLocaleString('fa-IR');
- if(!cart.length){box.innerHTML='<div class="cart-empty">سبد سفارش هنوز خالیه.</div>';return;}
- box.innerHTML=cart.map((x,i)=>`<div class="cart-row"><span>${i+1}. ${x.name}<br><small style="color:#bdaed0">${x.price}</small></span><button onclick="removeItem(${i})">حذف</button></div>`).join('');
+ if(!cart.length){
+  box.innerHTML='<div class="empty">سبد خریدت خالیه.</div>';
+ }else{
+  box.innerHTML=cart.map((x,i)=>`
+   <div class="cart-row">
+    <span>${x.name}</span>
+    <span>${x.price?money(x.price):'استعلام قیمت'}</span>
+    <button class="remove" onclick="removeItem(${i})">حذف</button>
+   </div>`).join('');
+ }
+ const total=cart.reduce((s,x)=>s+x.price,0);
+ document.getElementById('total').textContent=money(total);
 }
-function removeItem(i){cart.splice(i,1);renderCart();}
-function clearCart(){cart=[];renderCart();}
-function sendOrder(){
- if(!cart.length){alert('اول یک محصول به سبد سفارش اضافه کن.');return;}
- const lines=cart.map((x,i)=>`${i+1}) ${x.name} — ${x.price}`).join('\\n');
- const message='سلام پیانو استور، برای ثبت سفارش این موارد رو می‌خواستم:\\n'+lines+'\\nلطفاً برای تکمیل سفارش راهنمایی کنید.';
- window.open(TELEGRAM_URL,'_blank','noopener');
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(()=>alert('متن سفارش کپی شد؛ در دایرکت تلگرام جای‌گذاری و ارسالش کن.')).catch(()=>prompt('متن سفارش را کپی کن:',message));}
- else{prompt('متن سفارش را کپی کن:',message);}
+function openCart(){document.getElementById('overlay').classList.add('show')}
+function closeCart(){document.getElementById('overlay').classList.remove('show')}
+function checkout(){
+ if(!cart.length){notify('اول یک سرویس انتخاب کن');return;}
+ let total=cart.reduce((s,x)=>s+x.price,0);
+ let msg='سلام، برای ثبت سفارش از سایت پیانو استور پیام می‌دم:\n\n';
+ cart.forEach((x,i)=>{
+  msg+=(i+1)+'. '+x.name+' - '+(x.price?money(x.price):'نیازمند استعلام قیمت')+'\n';
+ });
+ msg+='\nجمع کل موارد دارای قیمت: '+money(total);
+ msg+='\nلطفاً برای تکمیل سفارش راهنمایی کنید.';
+ window.open(TELEGRAM+'','_blank');
+ navigator.clipboard?.writeText(msg).then(
+  ()=>notify('متن سفارش کپی شد؛ در تلگرام جای‌گذاری کن'),
+  ()=>notify('سفارش رو در تلگرام ارسال کن')
+ );
 }
+render();
 </script>
 </body>
 </html>
